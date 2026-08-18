@@ -5,7 +5,7 @@
 			<article>
 				<header>
 					<h1><a href='#'><?php the_title(); ?></a></h1>
-					<p>Posted on <time datetime="<?php echo get_the_date('c'); ?>"><?php echo get_the_date('F jS, Y'); ?></time></p>
+					<p>Posted by <a href="<?php echo get_the_author_meta( 'user_url' ) ? get_the_author_meta( 'user_url' ) : get_author_posts_url( get_the_author_meta( 'ID' ) ); ?>" rel="author"><?php the_author(); ?></a> on <time datetime="<?php echo get_the_date('c'); ?>"><?php echo get_the_date('F jS, Y'); ?></time></p>
 				</header>
 				<section>
 					<?php the_content(); ?>
